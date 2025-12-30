@@ -18,6 +18,7 @@ import (
 	_ "go.podman.io/image/v5/openshift"
 	_ "go.podman.io/image/v5/sif"
 	_ "go.podman.io/image/v5/tarball"
+	_ "go.podman.io/image/v5/nix"
 	// The docker-daemon transport is registeredy by docker_daemon*.go
 	// The storage transport is registered by storage*.go
 )
